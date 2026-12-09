@@ -286,11 +286,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796662526,
-        "narHash": "sha256-V1noWGIjMMyJWskAsNs9TujZDLQSrHrJx7OeFgKDe3I=",
+        "lastModified": 1796747733,
+        "narHash": "sha256-Q1zC8V3akttBVF6hNsTEDaf3zbV4Gio/Xd7wAIlHijU=",
         "owner": "nvim-neorocks",
         "repo": "neorocks",
-        "rev": "ae2857ecb6c2c68adfe99dc133583953d23e5ef2",
+        "rev": "f8b70d59d3018565710b7f4a69b387074a3bccd1",
         "type": "github"
       },
       "original": {
@@ -309,11 +309,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796601749,
-        "narHash": "sha256-vjpt91pcW8t1qOFc6fRfWrZ9EcOEhgNm7Tm8Ko0DfaY=",
+        "lastModified": 1796688163,
+        "narHash": "sha256-cX9pDNi15lo0lpglbSEStFVy/opwVi1DgvHwG+tTSZ8=",
         "owner": "nix-community",
         "repo": "neovim-nightly-overlay",
-        "rev": "01f86b3e7fecacfeb5318d7f91c8fdabf2e286d0",
+        "rev": "937ca6d9b6ab66f3cf4cbe6fb01cb4ee14dcbfa5",
         "type": "github"
       },
       "original": {
@@ -325,11 +325,11 @@
     "neovim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796563157,
-        "narHash": "sha256-Xy8bhmVSXxICsuau0Rwlwj/69Xhd5rvDjvrbpIfwG10=",
+        "lastModified": 1796682495,
+        "narHash": "sha256-nKFem487xxQ8C7qmMktMcEcO3F1NUpDMf3Ev22Q19Ow=",
         "owner": "neovim",
         "repo": "neovim",
-        "rev": "701dce363b2afb15a6a82c6adc0c4f09b74ef9cd",
+        "rev": "2b3aa427a570a33c42f6ef5bfd851a2cd129a549",
         "type": "github"
       },
       "original": {
