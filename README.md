@@ -23,9 +23,6 @@
 [![Issues][issues-shield]][issues-url]
 [![Build Status][ci-shield]][ci-url]
 [![LuaRocks][luarocks-shield]][luarocks-url]
-<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-10-purple.svg?style=for-the-badge)](#contributors-)
-<!-- ALL-CONTRIBUTORS-BADGE:END -->
 </div>
 <!-- markdownlint-restore -->
 
@@ -265,40 +262,6 @@ Here are some other plugins I recommend for Haskell development:
   Collection of Haskell snippets for [LuaSnip](https://github.com/L3MON4D3/LuaSnip).
 - [luc-tielen/telescope_hoogle](https://github.com/luc-tielen/telescope_hoogle):
   Hoogle search.
-
-## Contributors ✨
-
-Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
-
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
-<table>
-  <tbody>
-    <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Trouble-Truffle"><img src="https://avatars.githubusercontent.com/u/90542764?v=4?s=100" width="100px;" alt="Perigord"/><br /><sub><b>Perigord</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/commits?author=Trouble-Truffle" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/saep"><img src="https://avatars.githubusercontent.com/u/1560366?v=4?s=100" width="100px;" alt="Sebastian Witte"/><br /><sub><b>Sebastian Witte</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/commits?author=saep" title="Code">💻</a> <a href="#infra-saep" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="https://github.com/mrcjkb/neotest-haskell/commits?author=saep" title="Documentation">📖</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/andy-bell101"><img src="https://avatars.githubusercontent.com/u/13719403?v=4?s=100" width="100px;" alt="Andy Bell"/><br /><sub><b>Andy Bell</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/commits?author=andy-bell101" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="http://cs-syd.eu"><img src="https://avatars.githubusercontent.com/u/3521180?v=4?s=100" width="100px;" alt="Tom Sydney Kerckhove"/><br /><sub><b>Tom Sydney Kerckhove</b></sub></a><br /><a href="#mentoring-NorfairKing" title="Mentoring">🧑‍🏫</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/shinzui"><img src="https://avatars.githubusercontent.com/u/519?v=4?s=100" width="100px;" alt="Nadeem Bitar"/><br /><sub><b>Nadeem Bitar</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/issues?q=author%3Ashinzui" title="Bug reports">🐛</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/MangoIV"><img src="https://avatars.githubusercontent.com/u/40720523?v=4?s=100" width="100px;" alt="Mango The Fourth"/><br /><sub><b>Mango The Fourth</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/issues?q=author%3AMangoIV" title="Bug reports">🐛</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://glitchbra.in"><img src="https://avatars.githubusercontent.com/u/29253044?v=4?s=100" width="100px;" alt="Hécate Moonlight"/><br /><sub><b>Hécate Moonlight</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/issues?q=author%3AKleidukos" title="Bug reports">🐛</a></td>
-    </tr>
-    <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/amaanq"><img src="https://avatars.githubusercontent.com/u/29718261?v=4?s=100" width="100px;" alt="Amaan Qureshi"/><br /><sub><b>Amaan Qureshi</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/commits?author=amaanq" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="http://bitsbybrad.com"><img src="https://avatars.githubusercontent.com/u/15267511?v=4?s=100" width="100px;" alt="Brad Sherman"/><br /><sub><b>Brad Sherman</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/commits?author=bradsherman" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/tilin94"><img src="https://avatars.githubusercontent.com/u/159173485?v=4?s=100" width="100px;" alt="Agustin Jimenez"/><br /><sub><b>Agustin Jimenez</b></sub></a><br /><a href="https://github.com/mrcjkb/neotest-haskell/issues?q=author%3Atilin94" title="Bug reports">🐛</a></td>
-    </tr>
-  </tbody>
-</table>
-
-<!-- markdownlint-restore -->
-<!-- prettier-ignore-end -->
-
-<!-- ALL-CONTRIBUTORS-LIST:END -->
-
-This project follows the [all-contributors](https://github.com/all-contributors/all-contributors)
-specification. Contributions of any kind welcome!
 
 <!-- MARKDOWN LNIKS & IMAGES -->
 <!-- markdownlint-disable -->
